@@ -1,0 +1,521 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: "Playfair Display", serif;
+    background: #fdfdfd; /
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 30px;
+    overflow: hidden;
+    border: 2px solid rgb(2, 233, 214);
+}
+
+/* Input */
+.search-box input {
+    border: none;
+    outline: none;
+    padding: 8px 15px;
+    font-size: 16px;
+    width: 220px; 
+}
+
+/* Button */
+.search-box button {
+    background: rgb(173, 165, 15);
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+
+
+/* Navbar */
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #000000;
+    padding: 15px 30px; 
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+
+/* Logo */
+#navbar h1 {
+    font-family: "Dancing Script", cursive;
+    color: rgb(158, 16, 162);
+    font-size: 40px; 
+}
+
+/* Menu */
+#navbar ul {
+    display: flex;
+}
+
+#navbar ul li {
+    list-style: none;
+}
+
+#navbar ul li a {
+    color: rgb(2, 170, 242);
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#navbar ul li a:hover {
+    background: white;
+    color: black;
+    border-radius: 25px; 
+}
+
+/*  Home  */
+#Home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    height: 550px;
+    padding: 20px;
+    text-align: center;
+
+ 
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                url("images/mobile\ background.avif") no-repeat center/cover;
+}
+
+/* Heading */
+.h-primary {
+    font-size: 4rem;
+    color: rgb(255, 0, 150);
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+/* Paragraph */
+#Home p {
+    font-size: 1.4rem;
+    color: white;
+    margin: 12px 0;
+    font-weight: 500;
+}
+
+/* Button */
+.btn {
+    padding: 12px 30px;
+    border: none;
+    background: brown;
+    color: white;
+    font-size: 1.3rem;
+    border-radius: 30px; 
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 4px 15px rgba(165, 42, 42, 0.4);
+}
+
+.btn:hover {
+    background: darkred;
+    transform: scale(1.1); 
+}
+
+/*  News */
+.News-container {
+    padding: 60px 20px;
+}
+
+#News {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px; 
+}
+
+#News .box {
+    border: 1px solid rgba(165, 42, 42, 0.2);
+    padding: 30px;
+    margin: 10px;
+    border-radius: 25px;
+    max-width: 350px;
+    background: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+#News .box:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+#News .box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/*  Top Phones (Logo) */
+#Top-Phones-section {
+    position: relative;
+    padding: 80px 20px;
+}
+
+#Top-Phones-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: url("images/kompani.png") no-repeat center/cover;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.15; /
+}
+
+#Top-Phones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 20px;
+}
+
+.Top-Phones-item {
+    padding: 20px;
+    background: rgb(207, 198, 198); 
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.4s;
+}
+
+.Top-Phones-item:hover {
+    transform: scale(1.2) rotate(5deg); 
+}
+
+#Top-Phones img {
+    height: 70px;
+}
+
+/* Top Phones (Display)  */
+.Top-Phones-container {
+    padding: 60px 20px;
+}
+
+#Top-Phones .box {
+    border: 1.5px solid brown;
+    padding: 40px;
+    margin: 15px;
+    border-radius: 30px;
+    max-width: 330px;
+    background: white; 
+    transition: 0.4s;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+#Top-Phones .box:hover {
+    border-color: rgb(255, 0, 150);
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(255, 0, 150, 0.1);
+}
+
+#Top-Phones .box img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain; 
+    margin-bottom: 15px;
+}
+
+/* Secondary heading */
+.h-secondary {
+    font-size: 1.8rem;
+    color: #333;
+}
+
+/* Center */
+.center {
+    text-align: center;
+}
+
+
+/* Footer Container */
+.main-footer {
+    background: #111827;
+    color: #d1d5db;
+    padding: 50px 20px 20px;
+    border-top: 1px solid #374151;
+    font-family: sans-serif;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+}
+
+/* Brand Section */
+.footer-logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.footer-logo-img {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 2px solid #10b981;
+}
+
+.footer-brand-name {
+    color: #10b981;
+    margin: 0;
+}
+
+/* Links & Typography */
+.footer-heading {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.footer-list {
+    list-style: none;
+    padding: 0;
+    font-size: 14px;
+    line-height: 2.5;
+}
+
+.footer-list a {
+    color: #9ca3af;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-list a:hover {
+    color: #10b981;
+}
+
+/* Verified & Payment Section */
+.verified-info p {
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.app-badges {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.app-badges img {
+    height: 35px;
+}
+
+.payment-title {
+    font-size: 12px;
+    color: #6b7280;
+    margin-bottom: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.payment-methods {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+.payment-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 4px 6px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
+
+.payment-card img {
+    height: 28px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Bottom Footer */
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.footer-hr {
+    border: 0;
+    border-top: 1px solid #374151;
+    margin-bottom: 20px;
+}
+
+.highlight-text {
+    color: #10b981;
+}
+
+
+
+/*Ultra-Responsive Design (2500px to 220px */
+
+/* 1. Large & Ultra-Wide Screens (1600px - 2500px) */
+@media only screen and (min-width: 1600px) {
+    #navbar, .News-container, #Top-Phones-section, .Top-Phones-container {
+        padding-left: 15%;
+        padding-right: 15%;
+    }
+    .h-primary {
+        font-size: 5rem;
+    }
+    #Home {
+        height: 700px;
+    }
+}
+/* 2. Laptops & sadaron Desktops (1024px - 1200px) */
+@media only screen and (max-width: 1200px) {
+    .h-primary {
+        font-size: 3.2rem;
+    }
+    #News .box, #Top-Phones .box {
+        max-width: 300px;
+    }
+}
+/* 3. Tablets & soto Laptops (768px - 1024px) */
+@media only screen and (max-width: 1024px) {
+    #navbar {
+        padding: 10px 20px;
+    }
+    #navbar h1 {
+        font-size: 32px;
+    }
+    #Home {
+        height: 500px;
+    }
+    #News .box {
+        max-width: 45%; 
+    }
+}
+/* 4. Mobile & Soto Tablets (450px - 768px) */
+@media only screen and (max-width: 768px) {
+    #navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+    #navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    #navbar ul li a {
+        font-size: 16px;
+        padding: 5px 10px;
+    }
+    .h-primary {
+        font-size: 2.8rem;
+    }
+    #Home p {
+        font-size: 1.1rem;
+    }
+}
+/* 5. Sadaron Smartphones (350px - 450px) */
+@media only screen and (max-width: 450px) {
+    .h-primary {
+        font-size: 2.2rem;
+    }
+    #Home {
+        height: 400px;
+    }
+    #News .box, #Top-Phones .box {
+        max-width: 100%;
+        margin: 10px 0;
+        padding: 25px;
+    }
+    .btn {
+        padding: 10px 20px;
+        font-size: 1.1rem;
+    }
+}
+/* 6. Small Smartphones (270px - 350px) */
+@media only screen and (max-width: 350px) {
+    #navbar h1 {
+        font-size: 28px;
+    }
+    #navbar ul li a {
+        font-size: 14px;
+        padding: 4px 8px;
+    }
+    .h-primary {
+        font-size: 1.8rem;
+    }
+    #News .box img, #Top-Phones .box img {
+        height: 180px;
+    }
+    .Top-Phones-item img {
+        height: 50px;
+    }
+}
+/* 7. oti soto Screens (220px - 270px) */
+@media only screen and (max-width: 270px) {
+    #navbar ul {
+        flex-direction: column;
+        gap: 5px;
+    }
+    .h-primary {
+        font-size: 1.4rem;
+    }
+    #Home p {
+        font-size: 0.9rem;
+    }
+    .btn {
+        width: 100%;
+        font-size: 1rem;
+    }
+    .h-secondary {
+        font-size: 1.2rem;
+    }
+    #Top-Phones .box {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 220px) {
+    .search-box input {
+        width: 120px;
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    .search-box button {
+        padding: 6px 8px;
+        font-size: 12px;
+    }
+}
